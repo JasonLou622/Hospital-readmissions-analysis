@@ -5,13 +5,13 @@ This project analyzes about 100,000 hospital encounters of patients with diabete
 
 **Goal:** To identify which factors in the data are associated with 30-day readmission, and which are not.
 
-**Headline finding:** The number of earlier inpatient admissions showed the clearest association: the 30-day rate rose from 8.6% with none to 46.2% with eight.
+**Headline finding:** The number of earlier inpatient admissions showed the clearest association: the 30-day rate rose from 8.6% with none to 13.3% with one, 17.9% with two and 24.1% with four. Small groups with eight or nine earlier admissions (fewer than 150 encounters each) were above 40%.
 
 ## Data
 
 - **Source:** UCI Machine Learning Repository, "Diabetes 130-US Hospitals for Years 1999-2008" https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008. The citation and license URL: https://creativecommons.org/licenses/by/4.0/ and citation: Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). Diabetes 130-US Hospitals for Years 1999-2008. UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
 - **Size:** 101,766 rows and 50 columns.
-- **What a row means:** each row is one hospital encounter (a stay of 1 to 14 days), not one patient. The encounters come from 69,990 unique patients, so some patients appear more than once.
+- **What a row means:** each row is one hospital encounter (a stay of 1 to 14 days), not one patient. The 99,343 encounters analyzed come from 69,990 unique patients, so some patients appear more than once.
 - **Outcome column:** `readmitted` (`<30` = readmitted within 30 days, `>30` = after 30 days, `NO` = not readmitted).
 - **Files:** `diabetic_data.csv` (main data) and `IDS_mapping.csv` (decodes admission type, discharge disposition, and admission source; three tables stacked in one file).
 - **Missing values** are stored as `?`: weight 96.9%, max_glu_serum 94.7%, A1Cresult 83.3%, medical_specialty 49.1%, payer_code 39.6%, percentages are from all 101,766 rows before exclusion. For lab tests, missing most likely means the test was not measured.
