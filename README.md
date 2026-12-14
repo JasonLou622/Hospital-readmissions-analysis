@@ -21,8 +21,8 @@ This project analyzes about 100,000 hospital encounters of patients with diabete
 | File | Description |
 |---|---|
 | `diabetes_readmission_analysis.ipynb` | The full analysis |
-| `diabetic_readmissions_data/diabetic_data.csv` | Main data (encounters) |
-| `diabetic_readmissions_data/IDS_mapping.csv` | Lookup codes |
+| `data/diabetic_data.csv` | Main data (encounters) |
+| `data/IDS_mapping.csv` | Lookup codes |
 | `.gitignore` | Ignore Mac system, Python environment and cache files, etc |
 | `README.md` | This file |
 
@@ -67,8 +67,8 @@ These are associations, not causes.
 
 ## How to Run
 
-1. The two CSV files `diabetic_data.csv` and `IDS_mapping.csv` are included in the folder `diabetic_readmissions_data/` and are also available from the UCI page above (CC BY 4.0).
-2. Open `diabetes_readmission_analysis.ipynb` in Google Colab, upload the two files, and update the file paths if needed. Or run it locally: keep the `diabetic_readmissions_data/` folder next to the notebook.
+1. The two CSV files `diabetic_data.csv` and `IDS_mapping.csv` are included in the folder `data/` and are also available from the UCI page above (CC BY 4.0).
+2. Open `diabetes_readmission_analysis.ipynb` in Google Colab, upload the two files, and update the file paths if needed. Or run it locally: keep the `data/` folder next to the notebook.
 3. Choose **Runtime, then Run all**.
 
 ## Author
