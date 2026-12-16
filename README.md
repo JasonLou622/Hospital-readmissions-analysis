@@ -9,7 +9,7 @@ This project analyzes about 100,000 hospital encounters of patients with diabete
 
 ## Data
 
-- **Source:** UCI Machine Learning Repository, "Diabetes 130-US Hospitals for Years 1999-2008" https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008. The citation and license URL: https://creativecommons.org/licenses/by/4.0/ and citation: Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). Diabetes 130-US Hospitals for Years 1999-2008. UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
+- **Source:** UCI Machine Learning Repository, "Diabetes 130-US Hospitals for Years 1999-2008" https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008. The license link goes under: https://creativecommons.org/licenses/by/4.0/ and the citation: Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). Diabetes 130-US Hospitals for Years 1999-2008. UCI Machine Learning Repository. https://doi.org/10.24432/C5230J
 - **Size:** 101,766 rows and 50 columns.
 - **What a row means:** each row is one hospital encounter (a stay of 1 to 14 days), not one patient. The 99,343 encounters analyzed come from 69,990 unique patients, so some patients appear more than once.
 - **Outcome column:** `readmitted` (`<30` = readmitted within 30 days, `>30` = after 30 days, `NO` = not readmitted).
